@@ -78,10 +78,3 @@ Se deben incluir los archivos multimedia que menciona el GPX; dejar únicamente 
 Si falta un adjunto o falla una conversión, el script muestra un error y se detiene antes de reemplazar el GeoJSON. Las copias de `web/media/` que ya no utiliza ninguna captura se eliminan al procesar.
 
 La subida directa desde OSMTracker debe configurarse en el teléfono con acceso al repositorio del grupo.
-
-## Publicar con GitHub Pages
-
-1. Mantener esta estructura en la raíz del repositorio, incluyendo `.github/workflows/procesar.yml`.
-2. Entrar en **Settings → Pages → Build and deployment** y seleccionar **GitHub Actions** en **Source**.
-3. Revisar la ejecución **Procesar GPX y publicar mapa** en la pestaña **Actions**. También se puede iniciarla desde **Run workflow**, seleccionando la rama predeterminada.
-4. Cuando termine correctamente, consultar el enlace público en **Settings → Pages**.
