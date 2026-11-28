@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>A pie por Pueblo Nuevo</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- En este lado estan el titulo, los filtros y la explicacion del mapa -->
+    <aside>
+        <p class="eyebrow">MAPEO COMUNITARIO · ALAJUELA</p>
+        <h1>A pie por<br>Pueblo Nuevo</h1>
+        <p class="intro">Explora los espacios, servicios y elementos del recorrido peatonal en Pueblo Nuevo y Gato Verde.</p>
+
+        <!-- JavaScript actualiza estos numeros al cambiar los filtros -->
+        <div class="stats">
+            <div>
+                <strong id="points">—</strong>
+                <span>registros visibles</span>
+            </div>
+            <div>
+                <strong id="tracks">—</strong>
+                <span>recorridos visibles</span>
+            </div>
+        </div>
+
+        <!-- Estos controles permiten elegir que registros se muestran -->
+        <section aria-label="Filtros del mapa">
+            <label for="category">Que queres ver</label>
+            <select id="category">
+                <option value="">Todas las categorias</option>
+            </select>
+
+            <label for="since">Observaciones desde</label>
+            <input type="date" id="since">
+            <p class="hint">Oculta registros anteriores a la fecha elegida. Los registros sin fecha se mantienen visibles.</p>
+            <button id="all">Mostrar todas las fechas</button>
+
+            <label class="check">
+                <input type="checkbox" id="group" checked> Agrupar puntos cercanos
+            </label>
+            <label class="check">
+                <input type="checkbox" id="route" checked> Mostrar recorridos
+            </label>
+            <button id="center">Centrar en los datos visibles</button>
+        </section>
+
+        <section>
+            <h2>Como leer el mapa</h2>
+            <!-- Los colores y sus nombres se agregan desde app.js -->
+            <div id="legend"></div>
+            <p class="hint">Selecciona un punto para consultar sus datos, ver fotografias o escuchar audios. Los numeros agrupan registros cercanos; acercate y pulsa el grupo para separar los que coinciden.</p>
+        </section>
+
+        <footer>
+            Captura inicial: 1 de octubre de 2026.<br>
+            El recorrido representa el trayecto registrado; no es una recomendacion de ruta accesible o segura.
+        </footer>
+    </aside>
+
+    <main>
+        <div id="map" aria-label="Mapa de movilidad peatonal"></div>
+        <p id="status" role="status">Cargando observaciones…</p>
+    </main>
+
+    <!-- Primero cargamos las bibliotecas y despues nuestro codigo. -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

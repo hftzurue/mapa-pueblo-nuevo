@@ -1,0 +1,224 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Dejamos los controles a la izquierda y el mapa a la derecha */
+body {
+    margin: 0;
+    color: #17332d;
+    font: 16px/1.5 system-ui,sans-serif;
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    height: 100vh;
+    background: #f5f8f7;
+}
+
+aside {
+    overflow: auto;
+    padding: 30px 28px;
+    border-right: 1px solid #d4e0db;
+}
+
+h1 {
+    font-size: 36px;
+    line-height: 1.1;
+    letter-spacing: -1.4px;
+    margin: 12px 0 20px;
+}
+
+h2 {
+    font-size: 17px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: #327763;
+    font-weight: 700;
+}
+
+.intro {
+    color: #4d655d;
+}
+
+section {
+    padding: 20px 0;
+    border-top: 1px solid #d4e0db;
+}
+
+/* Los numeros de puntos y recorridos que se estan mostrando */
+.stats {
+    display: flex;
+    gap: 32px;
+    margin: 24px 0;
+}
+
+.stats strong {
+    display: block;
+    font-size: 30px;
+}
+
+.stats span,.hint,footer {
+    font-size: 14px;
+    color: #526b61;
+}
+
+/* Aqui damos forma a los filtros y a los botones */
+label {
+    display: block;
+    font-weight: 600;
+    margin: 10px 0 6px;
+}
+
+select,input[type=date],button {
+    font: inherit;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b5c9bf;
+    border-radius: 7px;
+    background: white;
+    color: #17332d;
+}
+
+button {
+    cursor: pointer;
+    margin: 5px 0;
+    background: #e6f1eb;
+}
+
+button:hover {
+    background: #d1e6db;
+}
+
+button:focus-visible,input:focus-visible,select:focus-visible {
+    outline: 3px solid #126f56;
+    outline-offset: 2px;
+}
+
+.check {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.check input {
+    margin-right: 8px;
+}
+
+/* Esta es la parte de la pagina donde aparece el mapa */
+main {
+    position: relative;
+    min-width: 0;
+}
+
+#map {
+    height: 100%;
+    width: 100%;
+}
+
+#status {
+    position: absolute;
+    z-index: 1000;
+    bottom: 26px;
+    left: 14px;
+    right: 14px;
+    width: fit-content;
+    max-width: calc(100% - 28px);
+    padding: 9px 14px;
+    background: white;
+    border-radius: 7px;
+    box-shadow: 0 2px 10px #0002;
+    font-size: 14px;
+}
+
+/* Los colores que explican las categorias del mapa */
+.legend-item {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+.swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Cada punto se dibuja como un circulo de color */
+.point-icon {
+    background: transparent;
+    border: 0;
+}
+
+.point-dot {
+    display: block;
+    width: 18px;
+    height: 18px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 1px 5px #0006;
+}
+
+/* La letra de las ventanas que se abren al pulsar un registro */
+.leaflet-popup-content {
+    font: 14px/1.5 system-ui;
+    overflow-wrap: anywhere;
+}
+
+.leaflet-popup-content h3 {
+    font-size: 17px;
+    margin: 0 0 10px;
+}
+
+footer {
+    padding: 15px 0;
+}
+
+/* En pantallas pequeñas ponemos los controles encima del mapa */
+@media(max-width:760px) {
+    body {
+        display: block;
+        height: auto;
+    }
+    aside {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 30px;
+    }
+    main {
+        height: 65vh;
+        min-height: 420px;
+    }
+    .stats {
+        margin: 12px 0;
+    }
+    section {
+        padding: 12px 0;
+    }
+}
+
+/* Para que las fotos y los audios quepan dentro de la ventana */
+.popup-media {
+    margin-top: 12px;
+    padding-top: 8px;
+    border-top: 1px solid #d4e0db;
+}
+
+.popup-media p {
+    font-size: 12px;
+}
+
+.popup-media img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+}
+
+.popup-media audio {
+    display: block;
+    width: 100%;
+}
