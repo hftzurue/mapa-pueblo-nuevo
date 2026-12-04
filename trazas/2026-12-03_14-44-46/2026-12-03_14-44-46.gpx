@@ -52,16 +52,16 @@
 		<ele>946.6999999999999</ele>
 		<time>2026-12-03T20:49:41Z</time>
 		<name><![CDATA[Servicio de interés]]></name>
+		<link href="2026-12-03_14-49-41.png">
+			<text>Farmacia: servicio de interés</text>
+			<type>image/png</type>
+		</link>
 		<sat>33</sat>
 	</wpt>
 	<wpt lat="10.020711666666667" lon="-84.22287">
 		<ele>944.0</ele>
 		<time>2026-12-03T20:50:07Z</time>
 		<name><![CDATA[Servicio de interés]]></name>
-		<link href="2026-12-03_14-50-07.png">
-			<text>Farmacia: servicio de interés</text>
-			<type>image/png</type>
-		</link>
 		<sat>32</sat>
 	</wpt>
 	<wpt lat="10.021985" lon="-84.22288833333332">
