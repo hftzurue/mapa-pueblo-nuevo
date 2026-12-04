@@ -34,7 +34,7 @@ web/
   style.css             Estilos de la página.
   data/
     mapa.geojson        Datos generados por el script.
-  media/                Multimedia preparada para publicar; se genera al procesar.
+  media/                Multimedia preparada para publicar.
 procesar_gpx.py         Procesamiento de las capturas.
 README.md               Descripción e instrucciones del proyecto.
 ```
@@ -73,8 +73,6 @@ trazas/
     voz.3gpp
 ```
 
-Se deben incluir los archivos multimedia que menciona el GPX; dejar únicamente el GPX o el ZIP sin descomprimir no permite procesar la captura completa. La relación entre los registros y sus archivos se obtiene de los enlaces del GPX.
+Se deben incluir los archivos multimedia que menciona el GPX y dejar únicamente el GPX o el ZIP sin descomprimir no permite procesar la captura completa. La relación entre los registros y sus archivos se obtiene de los enlaces del GPX.
 
 Si falta un adjunto o falla una conversión, el script muestra un error y se detiene antes de reemplazar el GeoJSON. Las copias de `web/media/` que ya no utiliza ninguna captura se eliminan al procesar.
-
-La subida directa desde OSMTracker debe configurarse en el teléfono con acceso al repositorio del grupo.
